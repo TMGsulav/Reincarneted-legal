@@ -8,9 +8,9 @@ This repository contains only public legal text. Keep the app repository private
 
 After GitHub Pages deploys from this repository's `main` branch at the root:
 
-- `https://tmgsulav.github.io/reincarnated-legal/privacy.html`
-- `https://tmgsulav.github.io/reincarnated-legal/terms.html`
-- `https://tmgsulav.github.io/reincarnated-legal/delete-account.html`
+- `https://tmgsulav.github.io/Reincarneted-legal/privacy.html`
+- `https://tmgsulav.github.io/Reincarneted-legal/terms.html`
+- `https://tmgsulav.github.io/Reincarneted-legal/delete-account.html`
 
 Use the privacy and account-deletion URLs in Play Console. If the repository is renamed,
 or a custom domain is added, replace these URLs in the Play Console listing and data-safety
@@ -28,7 +28,7 @@ form.
 6. Wait a minute or two, then open each public URL and confirm it loads without
    authentication (use an incognito window).
 
-All links in the HTML are relative, so the site works from the `/reincarnated-legal/`
+All links in the HTML are relative, so the site works from the `/Reincarneted-legal/`
 subpath without any configuration.
 
 ## Content changes
